@@ -102,3 +102,5 @@
 2025-05-01 17:10:40 - GET /search?q=%27%20OR%20%271%27%3D%271 HTTP/1.1 Host: www.example.com User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36 Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8 Accept-Encoding: gzip, deflate, br Accept-Language: en-US,en;q=0.9 Connection: keep-alive - malicious(ML)
 2026-02-02 09:37:48 - http://127.0.0.1:5000/?input=' OR 1=1 -- - malicious(signature)
 2026-02-02 09:38:06 - http://127.0.0.1:5000/?input=<script>alert(1)</script> - malicious(signature)
+2026-02-02 09:41:15 - http://127.0.0.1:5000/?input=' OR 1=1 -- - malicious(signature)
+2026-02-02 09:41:29 - http://127.0.0.1:5000/?input=<script>alert(1)</script> - malicious(signature)
